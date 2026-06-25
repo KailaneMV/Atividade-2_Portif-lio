@@ -179,3 +179,87 @@ header {
     border-radius: 30px;
     font-weight: bold;
 }
+.projetos {
+    max-width: 1200px;
+    margin: auto;
+    padding: 100px 40px;
+}
+
+.projetos-titulo {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.projetos-titulo span {
+    color: #cc2d6f;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.projetos-titulo h2 {
+    font-size: 42px;
+    margin-top: 15px;
+}
+
+.cards-projetos {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card-projeto {
+    width: 350px;
+    min-height: 320px;
+    padding: 35px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    transition: transform 0.3s ease;
+}
+
+.card-projeto:hover {
+    transform: translateY(-8px);
+}
+
+.card-projeto h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.card-projeto p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.tech-tags span {
+    background-color: #fdebf3;
+    color: #cc2d6f;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.card-projeto a {
+    text-decoration: none;
+    color: #cc2d6f;
+    font-weight: bold;
+}
+
+.destaque {
+    border: 2px solid #f5c2d7;
+}
