@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #2d2d2d;
+}
+header {
+    width: 100%;
+    background-color: white;
+    border-bottom: 1px solid #f0f0f0;
+}
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 34px;
+    font-weight: bold;
+    color: #cc2d6f;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-links a:hover {
+    color: #cc2d6f;
+}
+.active {
+    color: #cc2d6f !important;
+}
+.btn-header {
+    text-decoration: none;
+    color: white;
+    background-color: #cc2d6f;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.hero {
+    max-width: 1200px;
+    margin: auto;
+    min-height: 85vh;
+    padding: 60px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.hero-text {
+    max-width: 550px;
+}
+.subtitle {
+    color: #cc2d6f;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.hero h1 {
+    font-size: 100px;
+    color: #cc2d6f;
+    margin: 20px 0;
+}
+.hero h2 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+.hero p {
+    font-size: 22px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+.btn-primary {
+    text-decoration: none;
+    background-color: #cc2d6f;
+    color: white;
+    padding: 16px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.btn-secondary {
+    text-decoration: none;
+    color: #cc2d6f;
+    border: 2px solid #cc2d6f;
+    padding: 16px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.hero-image img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+}
