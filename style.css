@@ -263,3 +263,56 @@ header {
 .destaque {
     border: 2px solid #f5c2d7;
 }
+.footer {
+    background-color: #fff9fc;
+    padding: 40px 40px;
+    text-align: center;
+    border-top: 1px solid #f0f0f0;
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer h3 {
+    font-size: 28px;
+    color: #cc2d6f;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #cc2d6f;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #a81f55;
+}
+
+.copy {
+    color: #aaa;
+    font-size: 14px;
+}
